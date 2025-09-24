@@ -1,6 +1,7 @@
 <!-- Banner / Cover -->
 <p align="center">
-  <img src="http://cdn.jsdelivr.net/gh/https://github.com/JutamasPuykham/image/552197199_1464282827958914_7951895578164928050_n.jpg"  />
+  <img src="![552197199_1464282827958914_7951895578164928050_n](https://github.com/user-attachments/assets/f75fd382-dbc5-43f0-84fd-b2e598e37de9)" />
+
 </p>
 
 <h1 align="center">Hi, I’m Jutamas Puykham <img height="30" src="https://em-content.zobj.net/thumbs/120/apple/354/waving-hand_1f44b.png" /></h1>
